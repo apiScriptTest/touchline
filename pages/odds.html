@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Odds · Touchline</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/base.css?v=19">
+<link rel="stylesheet" href="../assets/css/layout.css?v=19">
+<link rel="stylesheet" href="../assets/css/components.css?v=19">
+<link rel="stylesheet" href="../assets/css/pages.css?v=19">
+</head>
+<body>
+<div class="app">
+<input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Abrir menu">
+<aside class="sidebar">
+<a class="brand" href="../index.html"><span class="brand-mark">T</span>Touchline</a>
+<nav class="nav" aria-label="Principal">
+<a href="../index.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h8v8H3zM13 3h8v5h-8zM13 10h8v11h-8zM3 13h8v8H3z"/></svg><span>Dashboard</span></a>
+<a href="jogos.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v16H4zM4 10h16M9 3v4M15 3v4"/></svg><span>Jogos</span></a>
+<a href="competicoes.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4h10v5a5 5 0 0 1-10 0zM7 6H4v2a3 3 0 0 0 3 3M17 6h3v2a3 3 0 0 1-3 3M12 14v4M8 21h8"/></svg><span>Competições</span></a>
+<a href="equipas.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/></svg><span>Equipas</span></a>
+<a href="estatisticas.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 20V10M12 20V4M19 20v-7"/></svg><span>Estatísticas</span></a>
+<a href="analise-de-jogos.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M11 4a7 7 0 1 0 0 14 7 7 0 0 0 0-14zM21 21l-5-5"/></svg><span>Análise de Jogos</span></a>
+<a href="odds.html" aria-current="page"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h14l-4-4M20 16H6l4 4"/></svg><span>Odds</span></a>
+<a href="value-finder.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 9-8 9-4-4.5L4 12z"/></svg><span>Value Finder</span></a>
+<a href="ai-analyst.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M7 7l2 2M15 15l2 2M17 7l-2 2M9 15l-2 2"/></svg><span>AI Analyst</span></a>
+<a href="bet-tracker.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h10M4 18h7M16 16l2 2 4-4"/></svg><span>Bet Tracker</span></a>
+<a href="telegram.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 2 11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg><span>Telegram</span></a>
+<a href="definicoes.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h10M18 7h2M4 17h2M10 17h10M14 5v4M6 15v4"/></svg><span>Definições</span></a>
+</nav>
+<p class="sidebar-foot">Fase 1 · estrutura visual. Sem dados reais.</p>
+</aside>
+<label for="nav-toggle" class="scrim"></label>
+<div class="main">
+<div class="topbar">
+<label for="nav-toggle" class="menu-btn" aria-label="Menu"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></label>
+<strong>Odds</strong>
+<span class="badge">18+ · Joga com responsabilidade</span>
+</div>
+<main class="content">
+<header class="page-head"><h1>Odds</h1><p class="muted">Comparação de odds entre operadores.</p></header>
+<p class="notice">Ferramenta de apoio à análise. Não garante resultados nem lucros. Apostar envolve risco; joga com responsabilidade e apenas se tiveres 18 anos ou mais.</p>
+<div class="toolbar"><div class="segmented" data-segmented="market" role="group" aria-label="Mercado"><button type="button" class="is-active" data-market="1x2">1X2</button><button type="button" data-market="ou25">Mais/Menos 2,5</button><button type="button" data-market="btts">Ambas marcam</button></div><span class="muted" id="odds-format">Odds decimais · 5 operadores</span></div>
+<div class="dash dash-odds">
+<div class="stack">
+<section class="card card-flush"><div class="card-head"><div><div class="match-title"><i class="crest" style="--c:#e11d48">A</i>Equipa A<span class="vs">vs</span>Equipa B<i class="crest" style="--c:#2563eb">B</i></div><p class="muted g-sub">Liga 1 · Hoje, 20:30</p></div><span class="count" id="odds-market">1X2</span></div>
+<div class="table-scroll"><table class="data-table odds-table" id="odds-table"><thead><tr><th class="team">Operador</th><th>1</th><th>X</th><th>2</th><th class="col-opt">Margem</th></tr></thead>
+<tbody>
+<tr><td class="team"><span class="t"><i class="crest" style="--c:#64748b">1</i>Operador 1</span></td><td><span class="o" data-odd="2.25">2,25</span></td><td><span class="o" data-odd="3.35">3,35</span></td><td><span class="o" data-odd="3.15">3,15</span></td><td class="margin col-opt">6,0%</td></tr>
+<tr><td class="team"><span class="t"><i class="crest" style="--c:#64748b">2</i>Operador 2</span></td><td><span class="o best" data-odd="2.30">2,30</span></td><td><span class="o" data-odd="3.30">3,30</span></td><td><span class="o" data-odd="3.10">3,10</span></td><td class="margin col-opt">6,0%</td></tr>
+<tr><td class="team"><span class="t"><i class="crest" style="--c:#64748b">3</i>Operador 3</span></td><td><span class="o" data-odd="2.20">2,20</span></td><td><span class="o best" data-odd="3.40">3,40</span></td><td><span class="o best" data-odd="3.20">3,20</span></td><td class="margin col-opt">6,1%</td></tr>
+<tr><td class="team"><span class="t"><i class="crest" style="--c:#64748b">4</i>Operador 4</span></td><td><span class="o" data-odd="2.28">2,28</span></td><td><span class="o" data-odd="3.25">3,25</span></td><td><span class="o" data-odd="3.15">3,15</span></td><td class="margin col-opt">6,4%</td></tr>
+<tr><td class="team"><span class="t"><i class="crest" style="--c:#64748b">5</i>Operador 5</span></td><td><span class="o" data-odd="2.18">2,18</span></td><td><span class="o" data-odd="3.30">3,30</span></td><td><span class="o" data-odd="3.05">3,05</span></td><td class="margin col-opt">9,0%</td></tr>
+</tbody>
+<tfoot><tr><td>Melhor odd</td><td>2,30</td><td>3,40</td><td>3,20</td><td class="col-opt">4,1%</td></tr><tr><td>Média</td><td>2,24</td><td>3,32</td><td>3,13</td><td class="col-opt">6,7%</td></tr></tfoot></table></div></section>
+<section class="card card-flush"><div class="card-head"><h2>Melhores odds de hoje</h2><span class="count">1X2</span></div>
+<div class="table-scroll"><table class="data-table odds-table"><thead><tr><th>Hora</th><th class="team">Jogo</th><th>1</th><th>X</th><th>2</th><th class="col-opt">Margem</th></tr></thead>
+<tbody>
+<tr><td>16:00</td><td class="team"><span class="t"><i class="crest" style="--c:#db2777">K</i>Equipa K<span class="muted">vs</span><i class="crest" style="--c:#65a30d">L</i>Equipa L</span></td><td><span class="o" data-odd="2.60">2,60</span></td><td><span class="o" data-odd="3.10">3,10</span></td><td><span class="o" data-odd="2.75">2,75</span></td><td class="margin col-opt">7,1%</td></tr>
+<tr><td>18:00</td><td class="team"><span class="t"><i class="crest" style="--c:#f59e0b">C</i>Equipa C<span class="muted">vs</span><i class="crest" style="--c:#7c3aed">D</i>Equipa D</span></td><td><span class="o" data-odd="1.70">1,70</span></td><td><span class="o" data-odd="3.80">3,80</span></td><td><span class="o" data-odd="5.00">5,00</span></td><td class="margin col-opt">5,1%</td></tr>
+<tr><td>20:30</td><td class="team"><span class="t"><i class="crest" style="--c:#e11d48">A</i>Equipa A<span class="muted">vs</span><i class="crest" style="--c:#2563eb">B</i>Equipa B</span></td><td><span class="o" data-odd="2.30">2,30</span></td><td><span class="o" data-odd="3.40">3,40</span></td><td><span class="o" data-odd="3.20">3,20</span></td><td class="margin col-opt">4,1%</td></tr>
+<tr><td>21:00</td><td class="team"><span class="t"><i class="crest" style="--c:#0891b2">M</i>Equipa M<span class="muted">vs</span><i class="crest" style="--c:#c026d3">N</i>Equipa N</span></td><td><span class="o" data-odd="2.05">2,05</span></td><td><span class="o" data-odd="3.25">3,25</span></td><td><span class="o" data-odd="3.60">3,60</span></td><td class="margin col-opt">7,3%</td></tr>
+</tbody></table></div></section>
+</div>
+<aside class="aside">
+<section class="card"><div class="card-head"><h2>Histórico</h2><span class="count">Odd 1 · Equipa A</span></div><div class="chart"><svg viewBox="0 0 300 100" preserveAspectRatio="none" role="img" aria-label="Evolução da odd 1 nas últimas 24 horas"><line class="chart-grid" x1="0" y1="25" x2="300" y2="25"/><line class="chart-grid" x1="0" y1="50" x2="300" y2="50"/><line class="chart-grid" x1="0" y1="75" x2="300" y2="75"/><polygon class="chart-area" points="0,100 0.0,73.3 42.9,73.3 85.7,66.7 128.6,60.0 171.4,66.7 214.3,46.7 257.1,40.0 300.0,33.3 300,100"/><polyline class="chart-line" points="0.0,73.3 42.9,73.3 85.7,66.7 128.6,60.0 171.4,66.7 214.3,46.7 257.1,40.0 300.0,33.3"/></svg><div class="chart-axis"><span>24 h atrás</span><span>Agora</span></div></div><dl class="kv"><div><dt>Abertura</dt><dd>2,18</dd></div><div><dt>Atual</dt><dd>2,30</dd></div><div><dt>Variação</dt><dd class="status-on">+5,5%</dd></div></dl></section>
+<section class="card"><h2>Operadores</h2><div class="filter-list"><div class="filter-item"><i class="crest" style="--c:#64748b">1</i><span>Operador 1</span><span class="count status-on">Ativo</span></div><div class="filter-item"><i class="crest" style="--c:#64748b">2</i><span>Operador 2</span><span class="count status-on">Ativo</span></div><div class="filter-item"><i class="crest" style="--c:#64748b">3</i><span>Operador 3</span><span class="count status-on">Ativo</span></div><div class="filter-item"><i class="crest" style="--c:#64748b">4</i><span>Operador 4</span><span class="count status-on">Ativo</span></div><div class="filter-item"><i class="crest" style="--c:#64748b">5</i><span>Operador 5</span><span class="count status-on">Ativo</span></div></div><div class="add-source">Adicionar fonte de dados</div></section>
+</aside>
+</div>
+</main>
+</div>
+</div>
+<script type="module" src="../assets/js/ui.js"></script>
+<script type="module" src="../assets/js/pages/odds.js"></script>
+</body>
+</html>

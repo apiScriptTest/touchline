@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Value Finder · Touchline</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/base.css?v=19">
+<link rel="stylesheet" href="../assets/css/layout.css?v=19">
+<link rel="stylesheet" href="../assets/css/components.css?v=19">
+<link rel="stylesheet" href="../assets/css/pages.css?v=19">
+</head>
+<body>
+<div class="app">
+<input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Abrir menu">
+<aside class="sidebar">
+<a class="brand" href="../index.html"><span class="brand-mark">T</span>Touchline</a>
+<nav class="nav" aria-label="Principal">
+<a href="../index.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h8v8H3zM13 3h8v5h-8zM13 10h8v11h-8zM3 13h8v8H3z"/></svg><span>Dashboard</span></a>
+<a href="jogos.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v16H4zM4 10h16M9 3v4M15 3v4"/></svg><span>Jogos</span></a>
+<a href="competicoes.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4h10v5a5 5 0 0 1-10 0zM7 6H4v2a3 3 0 0 0 3 3M17 6h3v2a3 3 0 0 1-3 3M12 14v4M8 21h8"/></svg><span>Competições</span></a>
+<a href="equipas.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/></svg><span>Equipas</span></a>
+<a href="estatisticas.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 20V10M12 20V4M19 20v-7"/></svg><span>Estatísticas</span></a>
+<a href="analise-de-jogos.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M11 4a7 7 0 1 0 0 14 7 7 0 0 0 0-14zM21 21l-5-5"/></svg><span>Análise de Jogos</span></a>
+<a href="odds.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h14l-4-4M20 16H6l4 4"/></svg><span>Odds</span></a>
+<a href="value-finder.html" aria-current="page"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 9-8 9-4-4.5L4 12z"/></svg><span>Value Finder</span></a>
+<a href="ai-analyst.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M7 7l2 2M15 15l2 2M17 7l-2 2M9 15l-2 2"/></svg><span>AI Analyst</span></a>
+<a href="bet-tracker.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h10M4 18h7M16 16l2 2 4-4"/></svg><span>Bet Tracker</span></a>
+<a href="telegram.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 2 11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg><span>Telegram</span></a>
+<a href="definicoes.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h10M18 7h2M4 17h2M10 17h10M14 5v4M6 15v4"/></svg><span>Definições</span></a>
+</nav>
+<p class="sidebar-foot">Fase 1 · estrutura visual. Sem dados reais.</p>
+</aside>
+<label for="nav-toggle" class="scrim"></label>
+<div class="main">
+<div class="topbar">
+<label for="nav-toggle" class="menu-btn" aria-label="Menu"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></label>
+<strong>Value Finder</strong>
+<span class="badge">18+ · Joga com responsabilidade</span>
+</div>
+<main class="content">
+<header class="page-head"><h1>Value Finder</h1><p class="muted">Discrepâncias entre probabilidades estimadas e odds.</p></header>
+<p class="notice">Ferramenta de apoio à análise. Não garante resultados nem lucros. Apostar envolve risco; joga com responsabilidade e apenas se tiveres 18 anos ou mais.</p>
+<div class="stats" id="value-stats"><div><b>5</b><span>oportunidades</span></div><div><b>+5,8%</b><span>valor médio</span></div><div><b>2</b><span>robustas</span></div><div><b>4</b><span>jogos analisados</span></div></div>
+<div class="dash dash-value">
+<section class="card card-flush"><div class="card-head"><h2>Possíveis apostas de valor</h2><span class="count">1X2 · melhor odd</span></div>
+<div class="table-scroll"><table class="data-table value-table"><thead><tr><th class="team">Seleção</th><th>Odd</th><th class="col-opt">Odd justa</th><th class="est">Estimativa</th><th class="is-sorted">Valor</th><th>Estado</th></tr></thead>
+<tbody id="value-body">
+<tr><td class="team"><div class="pick"><b>Equipa C</b><small>Equipa C – Equipa D · 18:00</small></div></td><td>1,70</td><td class="col-opt">1,59</td><td class="est"><div class="estimate"><div class="range"><span class="range-fill" style="left:66.7%;width:10.0%"></span><span class="range-tick" style="left:64.7%"></span></div><span>63% ± 3 p.p.</span></div></td><td><div class="edge"><b>+7,1%</b><small>+2,0% a +12,2%</small></div></td><td><span class="status status-ok">Robusto</span></td></tr>
+<tr><td class="team"><div class="pick"><b>Equipa M</b><small>Equipa M – Equipa N · 21:00</small></div></td><td>2,05</td><td class="col-opt">1,92</td><td class="est"><div class="estimate"><div class="range"><span class="range-fill" style="left:50.0%;width:6.7%"></span><span class="range-tick" style="left:48.0%"></span></div><span>52% ± 2 p.p.</span></div></td><td><div class="edge"><b>+6,6%</b><small>+2,5% a +10,7%</small></div></td><td><span class="status status-ok">Robusto</span></td></tr>
+<tr><td class="team"><div class="pick"><b>Equipa A</b><small>Equipa A – Equipa B · 20:30</small></div></td><td>2,30</td><td class="col-opt">2,17</td><td class="est"><div class="estimate"><div class="range"><span class="range-fill" style="left:38.3%;width:10.0%"></span><span class="range-tick" style="left:39.1%"></span></div><span>46% ± 3 p.p.</span></div></td><td><div class="edge"><b>+5,8%</b><small>−1,1% a +12,7%</small></div></td><td><span class="status status-warn">Incerto</span></td></tr>
+<tr><td class="team"><div class="pick"><b>Empate</b><small>Equipa K – Equipa L · 16:00</small></div></td><td>3,10</td><td class="col-opt">2,94</td><td class="est"><div class="estimate"><div class="range"><span class="range-fill" style="left:16.7%;width:13.3%"></span><span class="range-tick" style="left:20.4%"></span></div><span>34% ± 4 p.p.</span></div></td><td><div class="edge"><b>+5,4%</b><small>−7,0% a +17,8%</small></div></td><td><span class="status status-warn">Incerto</span></td></tr>
+<tr><td class="team"><div class="pick"><b>Equipa K</b><small>Equipa K – Equipa L · 16:00</small></div></td><td>2,60</td><td class="col-opt">2,50</td><td class="est"><div class="estimate"><div class="range"><span class="range-fill" style="left:28.3%;width:10.0%"></span><span class="range-tick" style="left:30.8%"></span></div><span>40% ± 3 p.p.</span></div></td><td><div class="edge"><b>+4,0%</b><small>−3,8% a +11,8%</small></div></td><td><span class="status status-warn">Incerto</span></td></tr>
+</tbody></table></div></section>
+<aside class="aside">
+<section class="card"><h2>Filtros</h2>
+<label class="field-group"><span class="eyebrow">Valor mínimo</span><select class="input" id="min-value"><option value="0">Qualquer</option><option value="3">3% ou mais</option><option value="4" selected>4% ou mais</option><option value="5">5% ou mais</option><option value="6">6% ou mais</option></select></label>
+<label class="field-group"><span class="eyebrow">Mercado</span><select class="input"><option>1X2</option></select></label>
+<label class="field-group"><span class="eyebrow">Competição</span><select class="input"><option>Todas</option></select></label></section>
+<section class="card"><h2>Como ler</h2>
+<dl class="kv"><div><dt>Valor</dt><dd>prob. × odd − 1</dd></div><div><dt>Odd justa</dt><dd>1 ÷ prob.</dd></div></dl>
+<p class="note">A faixa verde é o intervalo da estimativa e a marca branca é a probabilidade implícita na odd. Se a marca fica dentro da faixa, o valor é incerto. As estimativas são um modelo e podem estar erradas.</p></section>
+</aside>
+</div>
+</main>
+</div>
+</div>
+<script type="module" src="../assets/js/ui.js"></script>
+<script type="module" src="../assets/js/pages/value-finder.js"></script>
+</body>
+</html>

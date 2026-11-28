@@ -1,0 +1,45 @@
+{
+  "gamesAnalyzed": 4,
+  "picks": [
+    {
+      "selection": "Equipa C",
+      "game": "Equipa C – Equipa D",
+      "time": "18:00",
+      "probability": 63,
+      "uncertainty": 3,
+      "odd": 1.7
+    },
+    {
+      "selection": "Equipa M",
+      "game": "Equipa M – Equipa N",
+      "time": "21:00",
+      "probability": 52,
+      "uncertainty": 2,
+      "odd": 2.05
+    },
+    {
+      "selection": "Equipa A",
+      "game": "Equipa A – Equipa B",
+      "time": "20:30",
+      "probability": 46,
+      "uncertainty": 3,
+      "odd": 2.3
+    },
+    {
+      "selection": "Empate",
+      "game": "Equipa K – Equipa L",
+      "time": "16:00",
+      "probability": 34,
+      "uncertainty": 4,
+      "odd": 3.1
+    },
+    {
+      "selection": "Equipa K",
+      "game": "Equipa K – Equipa L",
+      "time": "16:00",
+      "probability": 40,
+      "uncertainty": 3,
+      "odd": 2.6
+    }
+  ]
+}

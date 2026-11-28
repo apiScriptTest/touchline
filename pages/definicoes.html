@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Definições · Touchline</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/base.css?v=19">
+<link rel="stylesheet" href="../assets/css/layout.css?v=19">
+<link rel="stylesheet" href="../assets/css/components.css?v=19">
+<link rel="stylesheet" href="../assets/css/pages.css?v=19">
+</head>
+<body>
+<div class="app">
+<input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Abrir menu">
+<aside class="sidebar">
+<a class="brand" href="../index.html"><span class="brand-mark">T</span>Touchline</a>
+<nav class="nav" aria-label="Principal">
+<a href="../index.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h8v8H3zM13 3h8v5h-8zM13 10h8v11h-8zM3 13h8v8H3z"/></svg><span>Dashboard</span></a>
+<a href="jogos.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v16H4zM4 10h16M9 3v4M15 3v4"/></svg><span>Jogos</span></a>
+<a href="competicoes.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4h10v5a5 5 0 0 1-10 0zM7 6H4v2a3 3 0 0 0 3 3M17 6h3v2a3 3 0 0 1-3 3M12 14v4M8 21h8"/></svg><span>Competições</span></a>
+<a href="equipas.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/></svg><span>Equipas</span></a>
+<a href="estatisticas.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 20V10M12 20V4M19 20v-7"/></svg><span>Estatísticas</span></a>
+<a href="analise-de-jogos.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M11 4a7 7 0 1 0 0 14 7 7 0 0 0 0-14zM21 21l-5-5"/></svg><span>Análise de Jogos</span></a>
+<a href="odds.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h14l-4-4M20 16H6l4 4"/></svg><span>Odds</span></a>
+<a href="value-finder.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 9-8 9-4-4.5L4 12z"/></svg><span>Value Finder</span></a>
+<a href="ai-analyst.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M7 7l2 2M15 15l2 2M17 7l-2 2M9 15l-2 2"/></svg><span>AI Analyst</span></a>
+<a href="bet-tracker.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h10M4 18h7M16 16l2 2 4-4"/></svg><span>Bet Tracker</span></a>
+<a href="telegram.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 2 11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg><span>Telegram</span></a>
+<a href="definicoes.html" aria-current="page"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h10M18 7h2M4 17h2M10 17h10M14 5v4M6 15v4"/></svg><span>Definições</span></a>
+</nav>
+<p class="sidebar-foot">Fase 1 · estrutura visual. Sem dados reais.</p>
+</aside>
+<label for="nav-toggle" class="scrim"></label>
+<div class="main">
+<div class="topbar">
+<label for="nav-toggle" class="menu-btn" aria-label="Menu"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></label>
+<strong>Definições</strong>
+<span class="badge">18+ · Joga com responsabilidade</span>
+</div>
+<main class="content">
+<header class="page-head"><h1>Definições</h1><p class="muted">Preferências da plataforma.</p></header>
+<div class="settings">
+<nav class="settings-nav" aria-label="Secções"><a class="is-active" href="#conta">Conta</a><a href="#preferencias">Preferências</a><a href="#fontes">Fontes de dados</a><a href="#responsavel">Jogo responsável</a></nav>
+<div class="settings-main">
+<section class="card card-flush" id="conta"><div class="card-head"><h2>Conta</h2></div>
+<div class="account"><span class="account-avatar"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM4 21c0-4 4-6 8-6s8 2 8 6"/></svg></span><div class="setting-info"><b>Sessão não iniciada</b><span>A conta fica disponível quando a autenticação estiver implementada.</span></div><button type="button" class="btn-primary" disabled>Iniciar sessão</button></div>
+<div class="setting"><div class="setting-info"><b>Nome</b><span>Como queres ser identificado.</span></div><div class="setting-control"><input class="input" type="text" placeholder="Nome" aria-label="Nome" disabled></div></div>
+<div class="setting"><div class="setting-info"><b>E-mail</b><span>Usado para iniciar sessão.</span></div><div class="setting-control"><input class="input" type="text" placeholder="nome@email.pt" aria-label="nome@email.pt" disabled></div></div>
+</section>
+<section class="card card-flush" id="preferencias"><div class="card-head"><h2>Preferências</h2><span class="count" id="save-status" role="status"></span></div>
+<div class="setting"><div class="setting-info"><b>Idioma</b><span>Língua da interface.</span></div><div class="setting-control"><select class="input" aria-label="Idioma" disabled><option>Português (Portugal)</option></select></div></div>
+<div class="setting"><div class="setting-info"><b>Formato de odds</b><span>Como as odds são apresentadas.</span></div><div class="setting-control"><div class="segmented" role="group" data-segmented="oddsFormat" aria-label="Formato de odds"><button type="button" class="is-active" data-value="decimal">Decimal</button><button type="button" data-value="fractional">Fracionária</button><button type="button" data-value="american">Americana</button></div></div></div>
+<div class="setting"><div class="setting-info"><b>Fuso horário</b><span>Usado nas horas dos jogos.</span></div><div class="setting-control"><select class="input" aria-label="Fuso horário" disabled><option>Lisboa (UTC+0)</option></select></div></div>
+<div class="setting"><div class="setting-info"><b>Moeda</b><span>Usada no Bet Tracker.</span></div><div class="setting-control"><select class="input" id="pref-currency" aria-label="Moeda"><option value="EUR">Euro (€)</option><option value="USD">Dólar dos EUA ($)</option><option value="GBP">Libra (£)</option></select></div></div>
+</section>
+<section class="card card-flush" id="fontes"><div class="card-head"><h2>Fontes de dados</h2></div>
+<div class="setting"><div class="setting-info"><b>Operadores de odds</b><span>Fontes usadas na comparação de odds.</span></div><div class="setting-control"><span class="chip">Por configurar</span><button type="button" class="btn-ghost" disabled>Configurar</button></div></div>
+<div class="setting"><div class="setting-info"><b>Resultados e estatísticas</b><span>Fonte de jogos, classificações e estatísticas.</span></div><div class="setting-control"><span class="chip">Por configurar</span><button type="button" class="btn-ghost" disabled>Configurar</button></div></div>
+<div class="setting"><div class="setting-info"><b>Origem dos dados atuais</b><span>O que a plataforma mostra neste momento.</span></div><div class="setting-control"><span class="muted">Ficheiros estáticos do projeto</span></div></div>
+</section>
+<section class="card card-flush" id="responsavel"><div class="card-head"><h2>Jogo responsável</h2></div>
+<p class="prose">O Touchline é uma ferramenta de apoio à análise e não garante resultados nem lucros. Apostar envolve risco e é proibido a menores de 18 anos. Em Portugal, o jogo online é regulado pelo SRIJ. Aposta apenas o que podes perder.</p></section>
+</div>
+</div>
+</main>
+</div>
+</div>
+<script type="module" src="../assets/js/ui.js"></script>
+<script type="module" src="../assets/js/pages/definicoes.js"></script>
+</body>
+</html>

@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dashboard · Touchline</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/base.css?v=19">
+<link rel="stylesheet" href="assets/css/layout.css?v=19">
+<link rel="stylesheet" href="assets/css/components.css?v=19">
+<link rel="stylesheet" href="assets/css/pages.css?v=19">
+</head>
+<body>
+<div class="app">
+<input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Abrir menu">
+<aside class="sidebar">
+<a class="brand" href="index.html"><span class="brand-mark">T</span>Touchline</a>
+<nav class="nav" aria-label="Principal">
+<a href="index.html" aria-current="page"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h8v8H3zM13 3h8v5h-8zM13 10h8v11h-8zM3 13h8v8H3z"/></svg><span>Dashboard</span></a>
+<a href="pages/jogos.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v16H4zM4 10h16M9 3v4M15 3v4"/></svg><span>Jogos</span></a>
+<a href="pages/competicoes.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4h10v5a5 5 0 0 1-10 0zM7 6H4v2a3 3 0 0 0 3 3M17 6h3v2a3 3 0 0 1-3 3M12 14v4M8 21h8"/></svg><span>Competições</span></a>
+<a href="pages/equipas.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/></svg><span>Equipas</span></a>
+<a href="pages/estatisticas.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 20V10M12 20V4M19 20v-7"/></svg><span>Estatísticas</span></a>
+<a href="pages/analise-de-jogos.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M11 4a7 7 0 1 0 0 14 7 7 0 0 0 0-14zM21 21l-5-5"/></svg><span>Análise de Jogos</span></a>
+<a href="pages/odds.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h14l-4-4M20 16H6l4 4"/></svg><span>Odds</span></a>
+<a href="pages/value-finder.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 9-8 9-4-4.5L4 12z"/></svg><span>Value Finder</span></a>
+<a href="pages/ai-analyst.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M7 7l2 2M15 15l2 2M17 7l-2 2M9 15l-2 2"/></svg><span>AI Analyst</span></a>
+<a href="pages/bet-tracker.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h10M4 18h7M16 16l2 2 4-4"/></svg><span>Bet Tracker</span></a>
+<a href="pages/telegram.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 2 11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg><span>Telegram</span></a>
+<a href="pages/definicoes.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h10M18 7h2M4 17h2M10 17h10M14 5v4M6 15v4"/></svg><span>Definições</span></a>
+</nav>
+<p class="sidebar-foot">Fase 1 · estrutura visual. Sem dados reais.</p>
+</aside>
+<label for="nav-toggle" class="scrim"></label>
+<div class="main">
+<div class="topbar">
+<label for="nav-toggle" class="menu-btn" aria-label="Menu"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></label>
+<strong>Dashboard</strong>
+<span class="badge">18+ · Joga com responsabilidade</span>
+</div>
+<main class="content">
+<header class="page-head head-row"><div><h1>Dashboard</h1><p class="muted" data-today>Hoje no futebol: jogos, odds e tendências.</p></div>
+<div class="head-actions"><a class="btn-ghost" href="pages/odds.html">Comparar odds</a><a class="btn-ghost" href="pages/value-finder.html">Value Finder</a><a class="btn-primary" href="pages/bet-tracker.html">Registar aposta</a></div></header>
+<div class="stats" id="stats" aria-live="polite"><div><span class="skeleton skeleton-text"></span></div><div><span class="skeleton skeleton-text"></span></div><div><span class="skeleton skeleton-text"></span></div><div><span class="skeleton skeleton-text"></span></div></div>
+<div class="dash">
+<section class="card matches" id="matches" aria-busy="true"><div class="card-head"><h2>Em direto e próximos jogos</h2></div><div class="skeleton-list"><div class="skeleton skeleton-row"></div><div class="skeleton skeleton-row"></div><div class="skeleton skeleton-row"></div><div class="skeleton skeleton-row"></div></div></section>
+<aside class="aside">
+<section class="card" id="featured"><div class="skeleton skeleton-block"></div></section>
+<section class="card" id="trends"><div class="skeleton skeleton-block-sm"></div></section>
+</aside>
+</div>
+<noscript><p class="notice">É necessário JavaScript para ver os dados do Dashboard.</p></noscript>
+<p class="notice">Ferramenta de apoio à análise. Não garante resultados nem lucros. Apostar envolve risco; joga com responsabilidade e apenas se tiveres 18 anos ou mais.</p>
+</main>
+</div>
+</div>
+<script type="module" src="assets/js/pages/dashboard.js"></script>
+</body>
+</html>
