@@ -1,61 +1,292 @@
 <!DOCTYPE html>
 <html lang="pt-PT">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Dashboard · Touchline</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/css/base.css?v=19">
-<link rel="stylesheet" href="assets/css/layout.css?v=19">
-<link rel="stylesheet" href="assets/css/components.css?v=19">
-<link rel="stylesheet" href="assets/css/pages.css?v=19">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>StatEdge – Análise de apostas desportivas</title>
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-<div class="app">
-<input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Abrir menu">
-<aside class="sidebar">
-<a class="brand" href="index.html"><span class="brand-mark">T</span>Touchline</a>
-<nav class="nav" aria-label="Principal">
-<a href="index.html" aria-current="page"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h8v8H3zM13 3h8v5h-8zM13 10h8v11h-8zM3 13h8v8H3z"/></svg><span>Dashboard</span></a>
-<a href="pages/jogos.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v16H4zM4 10h16M9 3v4M15 3v4"/></svg><span>Jogos</span></a>
-<a href="pages/competicoes.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4h10v5a5 5 0 0 1-10 0zM7 6H4v2a3 3 0 0 0 3 3M17 6h3v2a3 3 0 0 1-3 3M12 14v4M8 21h8"/></svg><span>Competições</span></a>
-<a href="pages/equipas.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/></svg><span>Equipas</span></a>
-<a href="pages/estatisticas.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 20V10M12 20V4M19 20v-7"/></svg><span>Estatísticas</span></a>
-<a href="pages/analise-de-jogos.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M11 4a7 7 0 1 0 0 14 7 7 0 0 0 0-14zM21 21l-5-5"/></svg><span>Análise de Jogos</span></a>
-<a href="pages/odds.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h14l-4-4M20 16H6l4 4"/></svg><span>Odds</span></a>
-<a href="pages/value-finder.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 9-8 9-4-4.5L4 12z"/></svg><span>Value Finder</span></a>
-<a href="pages/ai-analyst.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M7 7l2 2M15 15l2 2M17 7l-2 2M9 15l-2 2"/></svg><span>AI Analyst</span></a>
-<a href="pages/bet-tracker.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h10M4 18h7M16 16l2 2 4-4"/></svg><span>Bet Tracker</span></a>
-<a href="pages/telegram.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 2 11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg><span>Telegram</span></a>
-<a href="pages/definicoes.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h10M18 7h2M4 17h2M10 17h10M14 5v4M6 15v4"/></svg><span>Definições</span></a>
-</nav>
-<p class="sidebar-foot">Fase 1 · estrutura visual. Sem dados reais.</p>
-</aside>
-<label for="nav-toggle" class="scrim"></label>
-<div class="main">
-<div class="topbar">
-<label for="nav-toggle" class="menu-btn" aria-label="Menu"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></label>
-<strong>Dashboard</strong>
-<span class="badge">18+ · Joga com responsabilidade</span>
-</div>
-<main class="content">
-<header class="page-head head-row"><div><h1>Dashboard</h1><p class="muted" data-today>Hoje no futebol: jogos, odds e tendências.</p></div>
-<div class="head-actions"><a class="btn-ghost" href="pages/odds.html">Comparar odds</a><a class="btn-ghost" href="pages/value-finder.html">Value Finder</a><a class="btn-primary" href="pages/bet-tracker.html">Registar aposta</a></div></header>
-<div class="stats" id="stats" aria-live="polite"><div><span class="skeleton skeleton-text"></span></div><div><span class="skeleton skeleton-text"></span></div><div><span class="skeleton skeleton-text"></span></div><div><span class="skeleton skeleton-text"></span></div></div>
-<div class="dash">
-<section class="card matches" id="matches" aria-busy="true"><div class="card-head"><h2>Em direto e próximos jogos</h2></div><div class="skeleton-list"><div class="skeleton skeleton-row"></div><div class="skeleton skeleton-row"></div><div class="skeleton skeleton-row"></div><div class="skeleton skeleton-row"></div></div></section>
-<aside class="aside">
-<section class="card" id="featured"><div class="skeleton skeleton-block"></div></section>
-<section class="card" id="trends"><div class="skeleton skeleton-block-sm"></div></section>
-</aside>
-</div>
-<noscript><p class="notice">É necessário JavaScript para ver os dados do Dashboard.</p></noscript>
-<p class="notice">Ferramenta de apoio à análise. Não garante resultados nem lucros. Apostar envolve risco; joga com responsabilidade e apenas se tiveres 18 anos ou mais.</p>
+
+<!-- ============ 1. CABEÇALHO E NAVEGAÇÃO ============ -->
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="#visao-geral">StatEdge</a>
+
+    <nav aria-label="Navegação principal">
+      <ul class="nav-list">
+        <li><a href="#visao-geral" aria-current="page">Visão Geral</a></li>
+        <li><a href="#analises">Análises de Jogos</a></li>
+        <li><a href="#calculadora">Calculadora &amp; Odds</a></li>
+        <li><a href="#banca">Gestão de Banca</a></li>
+        <li><a href="#metodologia">Metodologia</a></li>
+      </ul>
+    </nav>
+
+    <!-- Indicadores estáticos: banca atual e filtro de desporto -->
+    <div class="header-tools">
+      <span class="bankroll-pill">Banca <strong class="num">1 248,50 €</strong></span>
+      <label class="sport-filter">
+        <span class="visually-hidden">Filtrar por desporto</span>
+        <select>
+          <option>Todos os desportos</option>
+          <option>Futebol</option>
+          <option>Basquetebol</option>
+          <option>Ténis</option>
+        </select>
+      </label>
+    </div>
+  </div>
+</header>
+
+<main class="container">
+
+  <!-- ============ 2. KPIs ============ -->
+  <section id="visao-geral" class="section" aria-labelledby="titulo-kpis">
+    <h1 id="titulo-kpis">Desempenho dos últimos 90 dias</h1>
+    <p class="section-note">110 apostas fechadas · 1 unidade = 10 € · banca inicial de 1 000 €</p>
+
+    <div class="kpi-grid">
+      <article class="card kpi">
+        <h2>Banca atual</h2>
+        <p class="kpi-value num">1 248,50 €</p>
+        <p class="kpi-sub positive">+248,50 € desde o início</p>
+      </article>
+      <article class="card kpi">
+        <h2>ROI</h2>
+        <p class="kpi-value num positive">+24,9%</p>
+        <p class="kpi-sub">Lucro sobre a banca inicial</p>
+      </article>
+      <article class="card kpi">
+        <h2>Yield</h2>
+        <p class="kpi-value num positive">+8,0%</p>
+        <p class="kpi-sub">Lucro sobre 310 u apostadas</p>
+      </article>
+      <article class="card kpi">
+        <h2>Unidades</h2>
+        <p class="kpi-value num positive">+24,85 u</p>
+        <p class="kpi-sub">Pior sequência: −7,2 u</p>
+      </article>
+      <article class="card kpi">
+        <h2>Taxa de acerto</h2>
+        <p class="kpi-value num">56,4%</p>
+        <p class="kpi-sub">62 ganhas em 110 · odd média 1,93</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- ============ 3. TABELA PRINCIPAL ============ -->
+  <section id="analises" class="section" aria-labelledby="titulo-tabela">
+    <h2 id="titulo-tabela">Mercados em análise</h2>
+    <p class="section-note">Ordenados por data. EV = probabilidade estimada × odd da casa − 1.</p>
+
+    <div class="table-wrap">
+      <table class="data-table">
+        <caption class="visually-hidden">Jogos e mercados analisados com odd, probabilidades, valor esperado e stake</caption>
+        <thead>
+          <tr>
+            <th scope="col">Data/Hora</th>
+            <th scope="col">Evento</th>
+            <th scope="col">Mercado / Seleção</th>
+            <th scope="col" class="right">Odd casa</th>
+            <th scope="col" class="right">Odd justa</th>
+            <th scope="col" class="right">Prob. implícita</th>
+            <th scope="col" class="right">Prob. estimada</th>
+            <th scope="col" class="right">EV</th>
+            <th scope="col" class="right">Stake</th>
+            <th scope="col">Estado</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr class="row-selected">
+            <td class="num">01 Dez · 20:15</td>
+            <td><strong>Benfica – Braga</strong><br><span class="muted">Futebol · Liga Portugal</span></td>
+            <td>1X2 · Vitória Benfica</td>
+            <td class="num right">1,95</td>
+            <td class="num right">1,79</td>
+            <td class="num right">51,3%</td>
+            <td class="num right">56,0%</td>
+            <td class="num right positive">+9,2%</td>
+            <td class="num right">1,00 u</td>
+            <td><span class="badge badge-high">Confiança alta</span></td>
+          </tr>
+          <tr>
+            <td class="num">01 Dez · 20:45</td>
+            <td><strong>FC Porto – Famalicão</strong><br><span class="muted">Futebol · Liga Portugal</span></td>
+            <td>Mais de 2,5 golos</td>
+            <td class="num right">1,90</td>
+            <td class="num right">1,75</td>
+            <td class="num right">52,6%</td>
+            <td class="num right">57,0%</td>
+            <td class="num right positive">+8,3%</td>
+            <td class="num right">0,75 u</td>
+            <td><span class="badge badge-high">Confiança alta</span></td>
+          </tr>
+          <tr>
+            <td class="num">02 Dez · 01:30</td>
+            <td><strong>Lakers – Nuggets</strong><br><span class="muted">Basquetebol · NBA</span></td>
+            <td>Handicap · Nuggets +3,5</td>
+            <td class="num right">1,92</td>
+            <td class="num right">1,82</td>
+            <td class="num right">52,1%</td>
+            <td class="num right">55,0%</td>
+            <td class="num right positive">+5,6%</td>
+            <td class="num right">0,50 u</td>
+            <td><span class="badge badge-mid">Confiança média</span></td>
+          </tr>
+          <tr>
+            <td class="num">02 Dez · 00:30</td>
+            <td><strong>Celtics – Knicks</strong><br><span class="muted">Basquetebol · NBA</span></td>
+            <td>Total · Mais de 221,5 pontos</td>
+            <td class="num right">1,91</td>
+            <td class="num right">1,85</td>
+            <td class="num right">52,4%</td>
+            <td class="num right">54,0%</td>
+            <td class="num right positive">+3,1%</td>
+            <td class="num right">0,50 u</td>
+            <td><span class="badge badge-mid">Confiança média</span></td>
+          </tr>
+          <tr>
+            <td class="num">02 Dez · 21:00</td>
+            <td><strong>Real Madrid – Girona</strong><br><span class="muted">Futebol · La Liga</span></td>
+            <td>Handicap · Real Madrid −1,5</td>
+            <td class="num right">2,10</td>
+            <td class="num right">2,17</td>
+            <td class="num right">47,6%</td>
+            <td class="num right">46,0%</td>
+            <td class="num right negative">−3,4%</td>
+            <td class="num right">0,00 u</td>
+            <td><span class="badge badge-skip">Sem valor</span></td>
+          </tr>
+          <tr>
+            <td class="num">03 Dez · 15:00</td>
+            <td><strong>Alcaraz – Sinner</strong><br><span class="muted">Ténis · ATP Finals</span></td>
+            <td>Vencedor · Alcaraz</td>
+            <td class="num right">1,80</td>
+            <td class="num right">1,92</td>
+            <td class="num right">55,6%</td>
+            <td class="num right">52,0%</td>
+            <td class="num right negative">−6,4%</td>
+            <td class="num right">0,00 u</td>
+            <td><span class="badge badge-skip">Sem valor</span></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- ============ 4. ANÁLISE DETALHADA ============ -->
+  <section class="section" aria-labelledby="titulo-ficha">
+    <h2 id="titulo-ficha">Ficha do jogo: Benfica – Braga</h2>
+    <p class="section-note">Liga Portugal · 01 Dez, 20:15 · Estádio da Luz · Aposta sugerida: vitória do Benfica a 1,95</p>
+
+    <div class="detail-layout">
+
+      <article class="card detail-main">
+        <section class="block">
+          <h3>Forma recente e confronto direto</h3>
+          <div class="two-col">
+            <div>
+              <h4>Benfica (últimos 5)</h4>
+              <p class="form-line"><span class="f w">V</span><span class="f w">V</span><span class="f d">E</span><span class="f w">V</span><span class="f w">V</span></p>
+              <p class="muted">12 golos marcados, 3 sofridos</p>
+            </div>
+            <div>
+              <h4>Braga (últimos 5)</h4>
+              <p class="form-line"><span class="f w">V</span><span class="f l">D</span><span class="f d">E</span><span class="f l">D</span><span class="f w">V</span></p>
+              <p class="muted">7 golos marcados, 8 sofridos</p>
+            </div>
+          </div>
+          <p><strong>H2H (últimos 5):</strong> Benfica 3 vitórias, 1 empate, 1 derrota. Média de 2,8 golos por jogo.</p>
+        </section>
+
+        <section class="block">
+          <h3>Métricas avançadas</h3>
+          <table class="mini-table">
+            <thead>
+              <tr><th scope="col">Métrica</th><th scope="col" class="right">Benfica</th><th scope="col" class="right">Braga</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">xG por jogo</th><td class="num right">2,10</td><td class="num right">1,35</td></tr>
+              <tr><th scope="row">xGA por jogo</th><td class="num right">0,78</td><td class="num right">1,24</td></tr>
+              <tr><th scope="row">Posse média</th><td class="num right">61%</td><td class="num right">52%</td></tr>
+              <tr><th scope="row">Remates por jogo</th><td class="num right">16,2</td><td class="num right">11,4</td></tr>
+              <tr><th scope="row">Pontos em casa / fora</th><td class="num right">2,6 (casa)</td><td class="num right">1,4 (fora)</td></tr>
+            </tbody>
+          </table>
+          <p><strong>Ausências:</strong> Benfica sem o lateral direito titular (suspenso). Braga sem o avançado centro (lesão muscular, 2 semanas).</p>
+        </section>
+
+        <section class="block">
+          <h3>Leitura de mercado e risco</h3>
+          <ul class="plain-list">
+            <li><strong>Movimento de linha:</strong> odd do Benfica passou de 1,88 para 1,95 nas últimas 12 horas.</li>
+            <li><strong>Liquidez:</strong> alta. Cerca de 480 000 € negociados no mercado 1X2.</li>
+            <li><strong>Ponto de atenção:</strong> equipa com rotações possíveis, a meio de uma semana com Liga dos Campeões.</li>
+            <li><strong>Risco:</strong> médio. Margem do EV depende de uma estimativa de 56%.</li>
+          </ul>
+        </section>
+      </article>
+
+      <aside class="card detail-side" aria-label="Resumo da aposta">
+        <h3>Resumo da aposta</h3>
+        <dl class="summary-list">
+          <div><dt>Odd casa</dt><dd class="num">1,95</dd></div>
+          <div><dt>Odd justa</dt><dd class="num">1,79</dd></div>
+          <div><dt>Prob. implícita</dt><dd class="num">51,3%</dd></div>
+          <div><dt>Prob. estimada</dt><dd class="num">56,0%</dd></div>
+          <div><dt>EV</dt><dd class="num positive">+9,2%</dd></div>
+          <div><dt>Stake</dt><dd class="num">1,00 u (10 €)</dd></div>
+          <div><dt>Lucro potencial</dt><dd class="num positive">+0,95 u</dd></div>
+        </dl>
+        <p class="muted">Stake equivalente a 0,8% da banca atual.</p>
+      </aside>
+
+    </div>
+  </section>
+
+  <!-- ============ PLACEHOLDERS: CALCULADORA E BANCA ============ -->
+  <section id="calculadora" class="section" aria-labelledby="titulo-calc">
+    <h2 id="titulo-calc">Calculadora &amp; Odds</h2>
+    <p class="section-note">Espaço reservado. Comparação de odds entre casas e cálculo de EV chegam na próxima fase.</p>
+  </section>
+
+  <section id="banca" class="section" aria-labelledby="titulo-banca">
+    <h2 id="titulo-banca">Gestão de Banca</h2>
+    <p class="section-note">Espaço reservado. Evolução da banca, drawdown e histórico de stakes chegam na próxima fase.</p>
+  </section>
+
+  <!-- ============ 5. METODOLOGIA ============ -->
+  <section id="metodologia" class="section" aria-labelledby="titulo-metodologia">
+    <h2 id="titulo-metodologia">Metodologia e glossário</h2>
+    <dl class="glossary">
+      <div class="card">
+        <dt>EV+ (valor esperado positivo)</dt>
+        <dd>Aposta em que a probabilidade estimada é superior à implícita na odd. Fórmula: EV = prob. estimada × odd − 1.</dd>
+      </div>
+      <div class="card">
+        <dt>Odd justa (fair odd)</dt>
+        <dd>Inverso da probabilidade estimada (1 ÷ prob.). Se a odd da casa for superior, existe valor.</dd>
+      </div>
+      <div class="card">
+        <dt>Stake</dt>
+        <dd>Valor apostado, medido em unidades. Aqui, 1 unidade equivale a 1% da banca inicial.</dd>
+      </div>
+      <div class="card">
+        <dt>Gestão de banca</dt>
+        <dd>Regras para dimensionar stakes e limitar perdas, de modo a sobreviver a sequências negativas.</dd>
+      </div>
+    </dl>
+  </section>
+
 </main>
-</div>
-</div>
-<script type="module" src="assets/js/pages/dashboard.js"></script>
+
+<footer class="site-footer">
+  <div class="container">
+    <p><strong>Jogo responsável.</strong> Apostar envolve risco de perda. Aposte apenas o que pode perder e nunca para recuperar perdas. Proibido a menores de 18 anos. Apoio em Portugal: SICAD, linha 1414.</p>
+    <p class="muted">Dados fictícios, apenas para demonstração. StatEdge não é um operador de apostas nem dá garantias de resultados.</p>
+  </div>
+</footer>
+
 </body>
 </html>
